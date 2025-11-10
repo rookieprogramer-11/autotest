@@ -1,0 +1,144 @@
+# 本代码由Cursor生成
+# 管理端认证模块测试数据示例
+# 演示一个接口包含多个测试用例的组织方式
+
+# 登录接口 - 包含多个测试用例
+login_cases:
+  # 正常场景
+  - case_name: "登录_正常_管理员账号"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "123456"
+    expected_status: 200
+    expected_token: true
+    tags: ["smoke", "positive"]  # 标记：冒烟测试、正向测试
+
+  - case_name: "登录_正常_普通管理员"
+    endpoint: "/admin/admins/login"
+    ausername: "manager"
+    apassword: "123456"
+    expected_status: 200
+    expected_token: true
+    tags: ["positive"]
+
+  # 异常场景 - 密码错误
+  - case_name: "登录_异常_密码错误"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "wrong_password"
+    expected_status: 401
+    expected_token: false
+    tags: ["negative", "security"]
+
+  - case_name: "登录_异常_密码为空"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: ""
+    expected_status: 400
+    expected_token: false
+    tags: ["negative", "validation"]
+
+  - case_name: "登录_异常_密码为空格"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "   "
+    expected_status: 400
+    expected_token: false
+    tags: ["negative", "validation"]
+
+  # 异常场景 - 用户名错误
+  - case_name: "登录_异常_用户不存在"
+    endpoint: "/admin/admins/login"
+    ausername: "not_exist_user"
+    apassword: "123456"
+    expected_status: 404
+    expected_token: false
+    tags: ["negative"]
+
+  - case_name: "登录_异常_用户名为空"
+    endpoint: "/admin/admins/login"
+    ausername: ""
+    apassword: "123456"
+    expected_status: 400
+    expected_token: false
+    tags: ["negative", "validation"]
+
+  - case_name: "登录_异常_用户名为空格"
+    endpoint: "/admin/admins/login"
+    ausername: "   "
+    apassword: "123456"
+    expected_status: 400
+    expected_token: false
+    tags: ["negative", "validation"]
+
+  # 边界场景
+  - case_name: "登录_边界_超长用户名"
+    endpoint: "/admin/admins/login"
+    ausername: "a" * 100
+    apassword: "123456"
+    expected_status: 400
+    expected_token: false
+    tags: ["boundary"]
+
+  - case_name: "登录_边界_超长密码"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "a" * 200
+    expected_status: 400
+    expected_token: false
+    tags: ["boundary"]
+
+  # 特殊字符场景
+  - case_name: "登录_特殊字符_SQL注入尝试"
+    endpoint: "/admin/admins/login"
+    ausername: "admin' OR '1'='1"
+    apassword: "123456"
+    expected_status: 400
+    expected_token: false
+    tags: ["security", "negative"]
+
+  - case_name: "登录_特殊字符_XSS尝试"
+    endpoint: "/admin/admins/login"
+    ausername: "<script>alert('xss')</script>"
+    apassword: "123456"
+    expected_status: 400
+    expected_token: false
+    tags: ["security", "negative"]
+
+# 登出接口 - 包含多个测试用例
+logout_cases:
+  - case_name: "登出_正常_有效token"
+    endpoint: "/admin/admins/logout"
+    method: "POST"
+    expected_status: 200
+    tags: ["smoke", "positive"]
+
+  - case_name: "登出_异常_无效token"
+    endpoint: "/admin/admins/logout"
+    method: "POST"
+    token: "invalid_token"
+    expected_status: 401
+    tags: ["negative"]
+
+  - case_name: "登出_异常_过期token"
+    endpoint: "/admin/admins/logout"
+    method: "POST"
+    token: "expired_token"
+    expected_status: 401
+    tags: ["negative"]
+
+# Token刷新接口 - 包含多个测试用例
+refresh_token_cases:
+  - case_name: "刷新Token_正常_有效token"
+    endpoint: "/admin/admins/refresh"
+    method: "POST"
+    expected_status: 200
+    tags: ["smoke", "positive"]
+
+  - case_name: "刷新Token_异常_无效token"
+    endpoint: "/admin/admins/refresh"
+    method: "POST"
+    token: "invalid_token"
+    expected_status: 401
+    tags: ["negative"]
+

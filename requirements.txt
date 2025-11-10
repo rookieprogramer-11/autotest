@@ -1,0 +1,39 @@
+# 本代码由Cursor生成
+# 测试框架核心
+pytest>=7.4.0
+pytest-html>=3.2.0
+pytest-xdist>=3.3.0
+pytest-rerunfailures>=11.1.2
+pytest-timeout>=2.1.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1
+pytest-json-report>=1.5.0
+
+# 报告和日志
+allure-pytest>=2.13.0
+pytest-html>=3.2.0
+
+# API 测试
+requests>=2.31.0
+httpx>=0.24.1
+
+# 数据驱动
+openpyxl>=3.1.2
+pandas>=2.0.3
+
+# 数据库测试
+pymysql>=1.1.0
+sqlalchemy>=2.0.20
+
+# 工具类
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+faker>=19.3.1
+
+# 日志
+loguru>=0.7.2
+
+# 其他工具
+jsonschema>=4.19.0
+deepdiff>=6.7.0
+

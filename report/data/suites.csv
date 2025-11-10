@@ -1,0 +1,41 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+    测试管理端登录接口（数据驱动）
+    功能：使用YAML文件中的测试数据测试管理端登录接口
+    参数：
+        api_client: API客户端fixture
+        case: 测试用例数据（从YAML文件加载）
+    返回：测试结果
+    ","11","test_admin_login[\u7ba1\u7406\u7aef\u7a7a\u5bc6\u7801]","tests.api","2025-11-07","passed","2025-11-07","","test_admin_login","",""
+"
+    测试管理端登录接口（数据驱动）
+    功能：使用YAML文件中的测试数据测试管理端登录接口
+    参数：
+        api_client: API客户端fixture
+        case: 测试用例数据（从YAML文件加载）
+    返回：测试结果
+    ","9","test_admin_login[\u7ba1\u7406\u7aef\u9519\u8bef\u5bc6\u7801]","tests.api","2025-11-07","passed","2025-11-07","","test_admin_login","",""
+"
+    测试管理端登录接口（数据驱动）
+    功能：使用YAML文件中的测试数据测试管理端登录接口
+    参数：
+        api_client: API客户端fixture
+        case: 测试用例数据（从YAML文件加载）
+    返回：测试结果
+    ","7","test_admin_login[\u7ba1\u7406\u7aef\u7528\u6237\u4e0d\u5b58\u5728]","tests.api","2025-11-07","passed","2025-11-07","","test_admin_login","",""
+"
+    测试管理端登录接口（数据驱动）
+    功能：使用YAML文件中的测试数据测试管理端登录接口
+    参数：
+        api_client: API客户端fixture
+        case: 测试用例数据（从YAML文件加载）
+    返回：测试结果
+    ","9","test_admin_login[\u7ba1\u7406\u7aef\u7a7a\u7528\u6237\u540d]","tests.api","2025-11-07","passed","2025-11-07","","test_admin_login","",""
+"
+    测试管理端登录接口（数据驱动）
+    功能：使用YAML文件中的测试数据测试管理端登录接口
+    参数：
+        api_client: API客户端fixture
+        case: 测试用例数据（从YAML文件加载）
+    返回：测试结果
+    ","14","test_admin_login[\u7ba1\u7406\u7aef\u6b63\u5e38\u767b\u5f55]","tests.api","2025-11-07","passed","2025-11-07","","test_admin_login","",""

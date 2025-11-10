@@ -1,0 +1,8 @@
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36mtest_env[0m:[36m30[0m - [1m当前测试环境: dev[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36mapi_client[0m:[36m44[0m - [1mAPI客户端已创建，基础URL: http://localhost:8090[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36msetup_test[0m:[36m90[0m - [1m开始执行测试: test_admin_login[\u7ba1\u7406\u7aef\u6b63\u5e38\u767b\u5f55][0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.api.test_admin_login[0m:[36mtest_admin_login[0m:[36m28[0m - [1m执行测试用例: 管理端正常登录[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mutils.api_client[0m:[36m_request[0m:[36m80[0m - [1m发送 POST 请求到: http://localhost:8090/admin/admins/login[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mutils.api_client[0m:[36m_request[0m:[36m89[0m - [1m响应状态码: 200[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.api.test_admin_login[0m:[36mtest_admin_login[0m:[36m45[0m - [1m响应数据: {'code': '1', 'msg': 'success', 'data': {'id': 1, 'ausername': 'admin', 'apassword': None, 'anickname': 'adminnick1', 'phone': '17816076861', 'role': 3, 'createdtime': None, 'updatedtime': None, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJlbXBJZCI6MSwiZXhwIjoxNzYyNTA1NjExfQ.GesJQ1AqSxh5xODTgNlptEGiHNa1Xkb4xZaiuSv5l3o', 'email': '1695911588@qq.com', 'profilePicture': 'https://web-tlias-zhc-02.oss-cn-hangzhou.aliyuncs.com/99364087-b506-498a-81cf-a8f7ff7d937e.jpg'}}[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36msetup_test[0m:[36m95[0m - [1m测试执行完成: test_admin_login[\u7ba1\u7406\u7aef\u6b63\u5e38\u767b\u5f55][0m

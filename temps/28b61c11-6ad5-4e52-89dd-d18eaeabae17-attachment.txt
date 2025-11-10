@@ -1,0 +1,7 @@
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36msetup_test[0m:[36m90[0m - [1m开始执行测试: test_admin_login[\u7ba1\u7406\u7aef\u7a7a\u5bc6\u7801][0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.api.test_admin_login[0m:[36mtest_admin_login[0m:[36m28[0m - [1m执行测试用例: 管理端空密码[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mutils.api_client[0m:[36m_request[0m:[36m80[0m - [1m发送 POST 请求到: http://localhost:8090/admin/admins/login[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mutils.api_client[0m:[36m_request[0m:[36m89[0m - [1m响应状态码: 200[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.api.test_admin_login[0m:[36mtest_admin_login[0m:[36m45[0m - [1m响应数据: {'code': '0', 'msg': '账号不存在', 'data': None}[0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36msetup_test[0m:[36m95[0m - [1m测试执行完成: test_admin_login[\u7ba1\u7406\u7aef\u7a7a\u5bc6\u7801][0m
+[32m2025-11-07 14:53:31[0m | [1mINFO    [0m | [36mtests.conftest[0m:[36mapi_client[0m:[36m46[0m - [1mAPI客户端已关闭[0m

@@ -1,0 +1,43 @@
+# 本代码由Cursor生成
+# 管理端登录测试数据 - YAML格式
+
+admin_login_cases:
+  # 正常登录用例
+  - case_name: "管理端正常登录"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "123456"
+    expected_status: 1
+    expected_token: true
+
+  # 错误密码用例
+  - case_name: "管理端错误密码"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: "123"
+    expected_status: 0
+    expected_token: false
+
+  # 不存在的用户
+  - case_name: "管理端用户不存在"
+    endpoint: "/admin/admins/login"
+    ausername: "not_exist_admin"
+    apassword: "123456"
+    expected_status: 0
+    expected_token: false
+
+  # 空用户名
+  - case_name: "管理端空用户名"
+    endpoint: "/admin/admins/login"
+    ausername: ""
+    apassword: "123456"
+    expected_status: 0
+    expected_token: false
+
+  # 空密码
+  - case_name: "管理端空密码"
+    endpoint: "/admin/admins/login"
+    ausername: "admin"
+    apassword: ""
+    expected_status: 0
+    expected_token: false

@@ -1,0 +1,54 @@
+# 本代码由Cursor生成
+# 测试环境配置
+environments:
+  dev:
+    base_url: "http://localhost:8090"
+    database:
+      host: "localhost"
+      port: 3306
+      user: "test_user"
+      password: "test_password"
+      database: "test_db"
+    api:
+      timeout: 30
+      retry_times: 3
+
+  test:
+    base_url: "http://test.example.com"
+    database:
+      host: "test-db.example.com"
+      port: 3306
+      user: "test_user"
+      password: "test_password"
+      database: "test_db"
+    api:
+      timeout: 30
+      retry_times: 3
+
+  prod:
+    base_url: "https://api.example.com"
+    database:
+      host: "prod-db.example.com"
+      port: 3306
+      user: "prod_user"
+      password: "prod_password"
+      database: "prod_db"
+    api:
+      timeout: 30
+      retry_times: 3
+
+# 测试配置
+test:
+  default_environment: "dev"
+  parallel_workers: 4
+  test_timeout: 300
+  screenshot_on_failure: true
+  video_on_failure: false
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_path: "logs/test.log"
+  max_bytes: 10485760
+  backup_count: 5

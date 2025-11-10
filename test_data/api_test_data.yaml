@@ -1,0 +1,53 @@
+# 本代码由Cursor生成
+# API测试数据 - YAML格式
+
+# 添加数据测试用例
+add_data_cases:
+  - case_name: "添加用户_正常"
+    data:
+      name: "张三"
+      email: "zhangsan@example.com"
+      phone: "13800138001"
+      age: 25
+    expected_status: 200
+    expected_message: "添加成功"
+    verify_method: "api" # 使用API验证
+    verify_endpoint: "/api/users"
+    verify_params:
+      email: "zhangsan@example.com"
+
+  - case_name: "添加用户_数据库验证"
+    data:
+      name: "李四"
+      email: "lisi@example.com"
+      phone: "13800138002"
+      age: 30
+    expected_status: 200
+    expected_message: "添加成功"
+    verify_method: "database" # 使用数据库验证
+    verify_sql: "SELECT * FROM users WHERE email = 'lisi@example.com'"
+    verify_fields:
+      - name
+      - email
+      - phone
+
+# 更新数据测试用例
+update_data_cases:
+  - case_name: "更新用户信息"
+    user_id: 1
+    data:
+      name: "王五"
+      email: "wangwu@example.com"
+    expected_status: 200
+    verify_method: "api"
+    verify_endpoint: "/api/users/1"
+
+# 删除数据测试用例
+delete_data_cases:
+  - case_name: "删除用户"
+    user_id: 1
+    expected_status: 200
+    verify_method: "database"
+    verify_sql: "SELECT * FROM users WHERE id = 1"
+    expected_count: 0 # 删除后应该查询不到数据
+
